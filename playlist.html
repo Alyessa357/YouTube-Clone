@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone - Playlist</title>
+
+    <link rel="shortcut icon" href="https://www.youtube.com/s/desktop/97ece783/img/favicon_144x144.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    
+</head>
+
+    <!-- Dark Mode - Manual Feature -->
+     <input type="checkbox" id="dark-toggle" hidden>
+
+<body>
+
+    <!-- TOP NAVIGATION SECTION -->
+    <nav>
+
+        <!-- Menu icon and Logo -->
+        <section class="logo">
+            <img src="resources/menu.svg" alt="" id="menu">
+            <img src="resources/logo.svg" alt="logo">
+            <span>ZA</span>
+        </section>
+
+        <!-- Search bar and voice search button -->
+        <section class="search">
+            <form class="search-bar">
+                <input type="text" placeholder="Search">
+                <button><img src="resources/search.svg" alt="search"></button>
+            </form>
+            <img src="resources/mic.svg" id="mic" alt="voice-search">
+        </section>
+
+        <!-- Navigation buttons -->
+        <section class="action-area">
+            <button class="create"><img src="resources/add.svg" alt="create">Create</button>
+            <button class="notify"><img src="resources/notify.svg" alt="notifications" id="notify"></button>
+            <button class="profile"><img src="resources/profile.png" alt="profile" id="profile"></button>
+        </section>
+
+    </nav>
+
+
+    <main>
+
+        <!-- LEFT, SIDE NAVIGATION SECTION -->
+        <section id="side-nav">
+
+            <!-- First category -->
+            <div class="category">
+                <div class="category-items" id="home">
+                    <img src="resources/home.svg" alt="home" class="dark-img">
+                    <strong>Home</strong> 
+                </div>
+                <div class="category-items">
+                    <img src="resources/shorts.svg" alt="shorts" class="dark-img">
+                    Shorts
+                </div>
+                <div class="category-items">
+                    <img src="resources/subscriptions.svg" alt="subscriptions" class="dark-img">
+                    Subscriptions
+                </div>
+
+                <!-- Dark Model - Manual feature - lable -->
+                <label for="dark-toggle" class="toggle-btn">
+                    Dark Mode 
+                </label>
+            </div>
+
+            <!-- Second category -->
+            <div class="category" id="responsive-view">
+                <div class="category-items">
+                    <h3 id="heading">You</h3>
+                    <i class="material-icons">keyboard_arrow_right</i>
+                </div> 
+
+                <div class="category-items">
+                    <img src="resources/history.svg" alt="history" class="dark-img">
+                    History
+                </div>
+                <a href="playlist.html" class="category-items" id="playlists-active">
+                    <img src="resources/playlists.svg" alt="playlists" class="dark-img">
+                    Playlists
+                </a>
+                <div class="category-items">
+                    <img src="resources/watch.svg" alt="watch" class="dark-img">
+                    Watch later
+                </div>
+                <div class="category-items">
+                    <img src="resources/like.svg" alt="like" class="dark-img">
+                    Liked videos
+                </div>
+                <div class="category-items">
+                    <img src="resources/videos.svg" alt="videos" class="dark-img">
+                    Your videos
+                </div>
+                <div class="category-items">
+                    <img src="resources/downloads.svg" alt="downloads" class="dark-img">
+                    Downloads
+                </div>
+            </div>
+
+            <!-- Third category -->
+            <div class="category" id="responsive-view">
+                <h3>Explore</h3>
+
+                <div class="category-items">
+                    <img src="resources/music.svg" alt="music" class="dark-img">
+                    Music
+                </div>
+                <div class="category-items">
+                    <img src="resources/gaming.svg" alt="gaming" class="dark-img">
+                    Gaming
+                </div>
+                <div class="category-items">
+                    <img src="resources/news.svg" alt="news" class="dark-img">
+                    News
+                </div>
+                <div class="category-items">
+                    <img src="resources/show.svg" alt="show" class="dark-img">
+                    Show more
+                </div>
+            </div>
+
+            <!-- Forth category -->
+            <div class="category" id="responsive-view">
+                <h3>More from YouTube</h3>
+
+                <div class="category-items">
+                    <img src="resources/youpremium.svg" alt="youtube-premium">
+                    YouTube Premium
+                </div>
+                <div class="category-items">
+                    <img src="resources/youstudio.svg" alt="youtube-studio">
+                    YouTube Studio
+                </div>
+                <div class="category-items">
+                    <img src="resources/youmusic.svg" alt="youtube-music">
+                    YouTube Music
+                </div>
+                <div class="category-items">
+                    <img src="resources/youkids.svg" alt="youtube-kids">
+                    YouTube Kids
+                </div>
+            </div>
+
+            <!-- Fifth category -->
+            <div class="category" id="responsive-view">
+                <div class="category-items">
+                    <img src="resources/settings.svg" alt="settings" class="dark-img">
+                    Settings
+                </div>
+                <div class="category-items">
+                    <img src="resources/report.svg" alt="report" class="dark-img">
+                    Report history
+                </div>
+                <div class="category-items">
+                    <img src="resources/help.svg" alt="help" class="dark-img">
+                    Help
+                </div>
+                <div class="category-items">
+                    <img src="resources/feedback.svg" alt="feedback" class="dark-img">
+                    Send feedback
+                </div>
+            </div>
+
+            <!-- Side nav footer items -->
+            <div class="side-nav-footer">
+            
+                <div class="footer-section-1">
+                    <span>About</span>
+                    <span>Press</span>
+                    <span>Copyright</span>
+                    <span>Contact Us</span>
+                    <span>Creator</span>
+                    <span>Advertise</span>
+                    <span>Developers</span>
+                </div>
+
+                <div class="footer-section-2">
+                    <span>Terms</span>
+                    <span>Privacy</span>
+                    <span>Policy & Safety</span>
+                    <span>How YouTube works</span>
+                    <span>Test new features</span>
+                </div>  
+
+                <span id="copyright">© 2026 Zaio Youtube Clone</span>      
+              
+            </div>
+
+        </section>
+
+
+        <!-- PLAYLIST CONTENT SECTION -->
+        <section id="video-section">
+
+            <div class="playlist-header">
+                <div class="playlist-header-main">
+                    <span class="playlist-badge">Playlist</span>
+                    <h1 class="playlist-title">Watch Next · For You</h1>
+                    <p class="playlist-meta">
+                        17 videos · From your current home feed · Auto-generated
+                    </p>
+                    <p class="playlist-description">
+                        A personalised mix of productivity, jazz, architecture, neuroscience, and tech videos
+                        based on the content in your YouTube Clone.
+                    </p>
+                </div>
+            </div>
+
+            <section id="playlist">
+
+                <!-- Radio controls (CSS-only video switching) -->
+                <input type="radio" name="playlist-video" id="pl-1" checked hidden>
+                <input type="radio" name="playlist-video" id="pl-2" hidden>
+                <input type="radio" name="playlist-video" id="pl-3" hidden>
+                <input type="radio" name="playlist-video" id="pl-4" hidden>
+                <input type="radio" name="playlist-video" id="pl-5" hidden>
+                <input type="radio" name="playlist-video" id="pl-6" hidden>
+                <input type="radio" name="playlist-video" id="pl-7" hidden>
+                <input type="radio" name="playlist-video" id="pl-8" hidden>
+                <input type="radio" name="playlist-video" id="pl-9" hidden>
+                <input type="radio" name="playlist-video" id="pl-10" hidden>
+                <input type="radio" name="playlist-video" id="pl-11" hidden>
+                <input type="radio" name="playlist-video" id="pl-12" hidden>
+                <input type="radio" name="playlist-video" id="pl-13" hidden>
+                <input type="radio" name="playlist-video" id="pl-14" hidden>
+                <input type="radio" name="playlist-video" id="pl-15" hidden>
+                <input type="radio" name="playlist-video" id="pl-16" hidden>
+                <input type="radio" name="playlist-video" id="pl-17" hidden>
+
+                <div class="playlist-layout">
+
+                    <!-- Main player -->
+                    <div class="playlist-player">
+
+                        <div class="playlist-frame frame-1">
+                            <iframe src="https://www.youtube.com/embed/fXyRprdoEoE?si=BYCzsO7MhDyFZoEZ"
+                                title="How to Build Systems to Actually Achieve Your Goals" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>How to Build Systems to Actually Achieve Your Goals</h2>
+                                <p>Justin Sung · 2.2M views · 7 months ago</p>
+                            </div>
+                        </div>
+
+                        <div class="playlist-frame frame-2">
+                            <iframe src="https://www.youtube.com/embed/JMOwf45cM4Q?si=LFlr4AzvGYefrtdE"
+                                title="[24/7 LIVE] Deep Focus LoFi ☕️ Calm Beats for Work, Study & Productivity" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>[24/7 LIVE] Deep Focus LoFi ☕️ Calm Beats for Work, Study & Productivity</h2>
+                                <p>Peaceful Flow &amp; Focus Lofi · 4.5K views · 1 month ago</p>
+                            </div>
+                        </div>
+
+                        <div class="playlist-frame frame-3">
+                            <iframe src="https://www.youtube.com/embed/OQdkjUM3yks?si=CtaRXDiWUa9iNAu1"
+                                title="How To Learn Any Skill So Fast It Feels Illegal" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>How To Learn Any Skill So Fast It Feels Illegal</h2>
+                                <p>Jim Kwik · 673K views · 8 months ago</p>
+                            </div>
+                        </div>
+
+                        <div class="playlist-frame frame-4">
+                            <iframe src="https://www.youtube.com/embed/CF97mtu3qlE?si=54wjF_fH-Qn8OMKp"
+                                title="How This Famous Architect Revolutionized The Way Architects Design" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>How This Famous Architect Revolutionized The Way Architects Design</h2>
+                                <p>Architectural Digest · 804K views · 10 months ago</p>
+                            </div>
+                        </div>
+
+                        <div class="playlist-frame frame-5">
+                            <iframe src="https://www.youtube.com/embed/pe3ndaTKjuM?si=X__W1b-jXhoTtr0P"
+                                title="The 3 Brain Strategies That *Actually* Rewire Your Mind (Neuroscience Explained)" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>The 3 Brain Strategies That *Actually* Rewire Your Mind (Neuroscience Explained)</h2>
+                                <p>Dr. Tracey Marks · 1.6M views · 1 year ago</p>
+                            </div>
+                        </div>
+
+                        <div class="playlist-frame frame-6">
+                            <iframe src="https://www.youtube.com/embed/U3n31M81RpE?si=D7iOfIG1ko6_y-Ca"
+                                title="Smooth Jazz Saxophone Music - Cool Cafe Vibes" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>Smooth Jazz Saxophone Music - Cool Cafe Vibes</h2>
+                                <p>Dr.SaxLove · 2.2M views · 7 months ago</p>
+                            </div>
+                        </div>
+
+                        <!-- Shorts -->
+                        <div class="playlist-frame frame-7">
+                            <iframe src="https://www.youtube.com/embed/k0XDGsv9nPE"
+                                title="Smooth Jazz Saxophone Music - Cool Cafe Vibes..." frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>Smooth Jazz Saxophone Music - Cool Cafe Vibes...</h2>
+                                <p>Short · 195K views</p>
+                            </div>
+                        </div>
+
+                        <div class="playlist-frame frame-8">
+                            <iframe src="https://www.youtube.com/embed/-2LmAkel0ZQ"
+                                title="2 Brain Exercises to Sharpen Your Memory! 🧠" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>2 Brain Exercises to Sharpen Your Memory! 🧠</h2>
+                                <p>Short · 58K views</p>
+                            </div>
+                        </div>
+
+                        <div class="playlist-frame frame-9">
+                            <iframe src="https://www.youtube.com/embed/guWuLB1eI8s"
+                                title="Van Gogh comes to life" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>Van Gogh comes to life</h2>
+                                <p>Short · 442K views</p>
+                            </div>
+                        </div>
+
+                        <div class="playlist-frame frame-10">
+                            <iframe src="https://www.youtube.com/embed/yjal28KdWXM"
+                                title="The Power of Creative Art" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>The Power of Creative Art</h2>
+                                <p>Short · 21M views</p>
+                            </div>
+                        </div>
+
+                        <div class="playlist-frame frame-11">
+                            <iframe src="https://www.youtube.com/embed/AmZThGLDR_c"
+                                title="Melodic deep house mix 2023" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>Melodic deep house mix 2023</h2>
+                                <p>Short · 1.1M views</p>
+                            </div>
+                        </div>
+
+                        <!-- Second long-form set -->
+                        <div class="playlist-frame frame-12">
+                            <iframe src="https://www.youtube.com/embed/vVPRbZ4Y378"
+                                title="how to create your best art (nobody teaches this)" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>how to create your best art (nobody teaches this)</h2>
+                                <p>World of Creatives · 679K views · 10 months ago</p>
+                            </div>
+                        </div>
+
+                        <div class="playlist-frame frame-13">
+                            <iframe src="https://www.youtube.com/embed/WORD_7mVv44?si=SwHoaPSqA7h7b4HL"
+                                title="Soulful Afro Deep House 2025 Stress Relief Chillout Mix" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>Soulful Afro Deep House 2025 Stress Relief Chillout Mix</h2>
+                                <p>Timeless Inspired · 185K views · 2 months ago</p>
+                            </div>
+                        </div>
+
+                        <div class="playlist-frame frame-14">
+                            <iframe src="https://www.youtube.com/embed/OgribLSWhNE?si=4EUhsLHbIhnAbH4O"
+                                title="Inside a Woodland Home Built Over Water to Become One With Nature" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>Inside a Woodland Home Built Over Water to Become One With Nature</h2>
+                                <p>Architectural Digest · 2.1M views · 8 months ago</p>
+                            </div>
+                        </div>
+
+                        <div class="playlist-frame frame-15">
+                            <iframe src="https://www.youtube.com/embed/d86ws7mQYIg?si=j8-czgFB6fYPpU1w"
+                                title="How does Computer Hardware Work? 💻🛠🔬 [3D Animated Teardown]" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>How does Computer Hardware Work? 💻🛠🔬 [3D Animated Teardown]</h2>
+                                <p>Branch Education · 3.6M views · 2 years ago</p>
+                            </div>
+                        </div>
+
+                        <div class="playlist-frame frame-16">
+                            <iframe src="https://www.youtube.com/embed/q8Y0mgSmyGg?si=Ov462mhFZwarAQSF"
+                                title="Luxury Texture Art: How I created this Masterpiece on a Budget!" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>Luxury Texture Art: How I created this Masterpiece on a Budget!</h2>
+                                <p>Mohamed Mahmoud Art · 191K views · 7 days ago</p>
+                            </div>
+                        </div>
+
+                        <div class="playlist-frame frame-17">
+                            <iframe src="https://www.youtube.com/embed/w4rG5GY9IlA?si=oB-imARA1iyDeVeW"
+                                title="Learning Software Engineering During the Era of AI | Raymond Fu | TEDxCSTU" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="playlist-player-meta">
+                                <h2>Learning Software Engineering During the Era of AI | Raymond Fu | TEDxCSTU</h2>
+                                <p>TEDx Talks · 631K views · 7 months ago</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Playlist list -->
+                    <div class="playlist-list">
+
+                        <!-- 1 -->
+                        <label class="playlist-item" for="pl-1">
+                            <span class="playlist-item-index">1</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/fXyRprdoEoE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBYZQ2cSlIg3MN32-Q9PPVU5Atb7g" alt="How to Build Systems to Actually Achieve Your Goals">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">How to Build Systems to Actually Achieve Your Goals</p>
+                                <span class="playlist-item-meta">Justin Sung · 2.2M views · 7 months ago</span>
+                            </div>
+                            <span class="playlist-item-duration">22:31</span>
+                        </label>
+
+                        <!-- 2 -->
+                        <label class="playlist-item" for="pl-2">
+                            <span class="playlist-item-index">2</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/JMOwf45cM4Q/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAj-BQmLVNOF0L4Wbv4XVQH5mdnnA" alt="Deep Focus LoFi">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">[24/7 LIVE] Deep Focus LoFi ☕️ Calm Beats for Work, Study &amp; Productivity</p>
+                                <span class="playlist-item-meta">Peaceful Flow &amp; Focus Lofi · 4.5K views · 1 month ago</span>
+                            </div>
+                            <span class="playlist-item-duration">LIVE</span>
+                        </label>
+
+                        <!-- 3 -->
+                        <label class="playlist-item" for="pl-3">
+                            <span class="playlist-item-index">3</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/OQdkjUM3yks/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDTlpWnFe_gQYdLz8iDEgKzGNC83w" alt="How To Learn Any Skill So Fast It Feels Illegal">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">How To Learn Any Skill So Fast It Feels Illegal</p>
+                                <span class="playlist-item-meta">Jim Kwik · 673K views · 8 months ago</span>
+                            </div>
+                            <span class="playlist-item-duration">18:45</span>
+                        </label>
+
+                        <!-- 4 -->
+                        <label class="playlist-item" for="pl-4">
+                            <span class="playlist-item-index">4</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/CF97mtu3qlE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLA2IQpXJOl4EHOl8gefR0xL3uSuAA" alt="Architectural Digest">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">How This Famous Architect Revolutionized The Way Architects Design | Architectural Digest</p>
+                                <span class="playlist-item-meta">Architectural Digest · 804K views · 10 months ago</span>
+                            </div>
+                            <span class="playlist-item-duration">14:09</span>
+                        </label>
+
+                        <!-- 5 -->
+                        <label class="playlist-item" for="pl-5">
+                            <span class="playlist-item-index">5</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/pe3ndaTKjuM/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC5l3KDgPJWvIwPJSXQgJ6qeSav1w" alt="The 3 Brain Strategies">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">The 3 Brain Strategies That *Actually* Rewire Your Mind (Neuroscience Explained)</p>
+                                <span class="playlist-item-meta">Dr. Tracey Marks · 1.6M views · 1 year ago</span>
+                            </div>
+                            <span class="playlist-item-duration">16:20</span>
+                        </label>
+
+                        <!-- 6 -->
+                        <label class="playlist-item" for="pl-6">
+                            <span class="playlist-item-index">6</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/U3n31M81RpE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBhwPwossUm-DPA20jM4mA0dI-xEg" alt="Smooth Jazz Saxophone Music - Cool Cafe Vibes">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">Smooth Jazz Saxophone Music - Cool Cafe Vibes • Relaxing Saxophone Instrumental</p>
+                                <span class="playlist-item-meta">Dr.SaxLove · 2.2M views · 7 months ago</span>
+                            </div>
+                            <span class="playlist-item-duration">3:01:12</span>
+                        </label>
+
+                        <!-- 7 -->
+                        <label class="playlist-item" for="pl-7">
+                            <span class="playlist-item-index">7</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/k0XDGsv9nPE/oar3.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLDkGaUne_cFfwUxMRoizFjAWauFPQ&usqp=CCk" alt="Smooth Jazz Short">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">Smooth Jazz Saxophone Music - Cool Cafe Vibes...</p>
+                                <span class="playlist-item-meta">Short · 195K views</span>
+                            </div>
+                            <span class="playlist-item-duration">0:28</span>
+                        </label>
+
+                        <!-- 8 -->
+                        <label class="playlist-item" for="pl-8">
+                            <span class="playlist-item-index">8</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/-2LmAkel0ZQ/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCLq-nnP726OEBFiz_bvUK8b8NFDA&usqp=CCk" alt="2 Brain Exercises">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">2 Brain Exercises to Sharpen Your Memory!</p>
+                                <span class="playlist-item-meta">Short · 58K views</span>
+                            </div>
+                            <span class="playlist-item-duration">0:31</span>
+                        </label>
+
+                        <!-- 9 -->
+                        <label class="playlist-item" for="pl-9">
+                            <span class="playlist-item-index">9</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/guWuLB1eI8s/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBD96vlIWSKdmgJbsVfHIEjYOl-vg&usqp=CCk" alt="Van Gogh comes to life">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">Van Gogh comes to life</p>
+                                <span class="playlist-item-meta">Short · 442K views</span>
+                            </div>
+                            <span class="playlist-item-duration">0:22</span>
+                        </label>
+
+                        <!-- 10 -->
+                        <label class="playlist-item" for="pl-10">
+                            <span class="playlist-item-index">10</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/yjal28KdWXM/oardefault.jpg?sqp=-oaymwEoCJwEENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBe4SfJNFvrhSTnioLuCnWa3tbqPQ&usqp=CCk" alt="The Power of Creative Art">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">The Power of Creative Art</p>
+                                <span class="playlist-item-meta">Short · 21M views</span>
+                            </div>
+                            <span class="playlist-item-duration">0:18</span>
+                        </label>
+
+                        <!-- 11 -->
+                        <label class="playlist-item" for="pl-11">
+                            <span class="playlist-item-index">11</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/AmZThGLDR_c/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLAJXnR95KzH95XxSfTxIR_RaVWYCw&usqp=CCk" alt="Melodic deep house mix 2023">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">Melodic deep house mix 2023</p>
+                                <span class="playlist-item-meta">Short · 1.1M views</span>
+                            </div>
+                            <span class="playlist-item-duration">0:37</span>
+                        </label>
+
+                        <!-- 12 -->
+                        <label class="playlist-item" for="pl-12">
+                            <span class="playlist-item-index">12</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/vVPRbZ4Y378/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAMYceNOvGuqVrq1d2aDeyKIP8geg" alt="how to create your best art">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">how to create your best art (nobody teaches this)</p>
+                                <span class="playlist-item-meta">World of Creatives · 679K views · 10 months ago</span>
+                            </div>
+                            <span class="playlist-item-duration">13:02</span>
+                        </label>
+
+                        <!-- 13 -->
+                        <label class="playlist-item" for="pl-13">
+                            <span class="playlist-item-index">13</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/WORD_7mVv44/hqdefault.jpg?sqp=-oaymwEnCOADEI4CSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCB6FjML4pRfN7V6LatNkMzSOmrUw" alt="Soulful Afro Deep House">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">Soulful Afro Deep House 2025 Stress Relief Chillout Mix</p>
+                                <span class="playlist-item-meta">Timeless Inspired · 185K views · 2 months ago</span>
+                            </div>
+                            <span class="playlist-item-duration">1:01:45</span>
+                        </label>
+
+                        <!-- 14 -->
+                        <label class="playlist-item" for="pl-14">
+                            <span class="playlist-item-index">14</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/OgribLSWhNE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBeb_0F7r9KR5OYRecW8PLVR-Bt5Q" alt="Inside a Woodland Home">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">Inside a Woodland Home Built Over Water to Become One With Nature</p>
+                                <span class="playlist-item-meta">Architectural Digest · 2.1M views · 8 months ago</span>
+                            </div>
+                            <span class="playlist-item-duration">11:05</span>
+                        </label>
+
+                        <!-- 15 -->
+                        <label class="playlist-item" for="pl-15">
+                            <span class="playlist-item-index">15</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/d86ws7mQYIg/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCZtzkmajPQbD6jYIANhFVCmXzcGg" alt="How does Computer Hardware Work?">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">How does Computer Hardware Work? 💻🛠🔬 [3D Animated Teardown]</p>
+                                <span class="playlist-item-meta">Branch Education · 3.6M views · 2 years ago</span>
+                            </div>
+                            <span class="playlist-item-duration">22:09</span>
+                        </label>
+
+                        <!-- 16 -->
+                        <label class="playlist-item" for="pl-16">
+                            <span class="playlist-item-index">16</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/q8Y0mgSmyGg/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCy2OqwKMZzzq9yLlYdv1eOL3EaHA" alt="Luxury Texture Art">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">Luxury Texture Art: How I created this Masterpiece on a Budget!</p>
+                                <span class="playlist-item-meta">Mohamed Mahmoud Art · 191K views · 7 days ago</span>
+                            </div>
+                            <span class="playlist-item-duration">19:03</span>
+                        </label>
+
+                        <!-- 17 -->
+                        <label class="playlist-item" for="pl-17">
+                            <span class="playlist-item-index">17</span>
+                            <div class="playlist-item-thumb">
+                                <img src="https://i.ytimg.com/vi/w4rG5GY9IlA/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD07LxmC_A5mzDbOpqIDffJ2Kgx_A" alt="Learning Software Engineering During the Era of AI">
+                            </div>
+                            <div class="playlist-item-info">
+                                <p class="playlist-item-title">Learning Software Engineering During the Era of AI | Raymond Fu | TEDxCSTU</p>
+                                <span class="playlist-item-meta">TEDx Talks · 631K views · 7 months ago</span>
+                            </div>
+                            <span class="playlist-item-duration">13:44</span>
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+    </main>
+
+</body>
+
+</html>

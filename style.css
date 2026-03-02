@@ -1,0 +1,1153 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #0f0f0f;
+    overflow-y: scroll;
+}
+
+
+/* TOP NAVIGATION SECTION*/
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 56px;
+    padding: 0 16px;
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Menu icon and logo */
+.logo {
+    display: flex;
+    align-items: center;
+    width: 169px;
+    cursor: pointer;
+}
+
+#menu {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+#menu:hover {
+    background-color: #e5e5e5;
+    border-radius: 50px;
+}
+
+.logo img {
+    padding: 18px 4px 18px 16px;
+}
+
+.logo span {
+    font-size: 10px;
+    color: #6d6d6d;
+    margin-bottom: 20px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 732px;
+    height: 40px;
+}
+
+/* Search bar and voice search button */
+.search-bar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 632px;
+    margin-left: 42px;
+    border-radius: 25px; 
+}
+
+.search-bar input {
+    border: 1px solid #c6c6c6;
+    border-top-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+    width: 568px;
+    height: 40px;
+    margin-left: 32px;
+    padding: 0 4px 0 16px;
+    font-size: 16px;
+}
+
+.search-bar button {
+    width: 67px;
+    height: 40px;
+    background-color: #f2f2f2;
+    border: 1px solid #c6c6c6;
+    border-left: none;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background-color: #e5e5e5;
+}
+
+#mic {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    background-color: #f2f2f2;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+#mic:hover {
+    background-color: #e5e5e5;
+}
+
+/* Navigation buttons */
+.action-area {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 225px;
+    height: 40px;
+}
+
+.action-area .create {
+    width: 97px;
+    height: 36px;
+    border: none;
+    border-radius: 25px;
+    background-color: #f2f2f2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: 14px;
+    color: #262626;
+    font-weight: 600;
+    padding-right: 2px;
+    cursor: pointer;
+}
+
+.action-area .create:hover {
+    background-color: #e5e5e5;
+}
+
+.action-area .notify {
+    width: 40px;
+    height: 40px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 50px;
+    background: none;
+    cursor: pointer;
+}
+
+.action-area .notify:hover {
+    background-color: #e5e5e5;
+    border-radius: 50px;
+}
+
+#notify {
+    width: 24px;
+    height: 24px;
+}
+
+.action-area .profile {
+    border: none;
+    background: none;
+    width: 60px;
+    height: 34px;
+    padding: 1px 6px;
+    cursor: pointer;
+}
+
+#profile {
+    width: 32px;
+    height: 32px;
+    margin: 0 8px;
+    border-radius: 50px;
+}
+
+
+/* MAIN SECTION */
+
+main {
+    display: flex;
+}
+
+/* Left, side navigation section */
+#side-nav {
+    display: flex;
+    flex-direction: column;
+    width: 240px;
+    height: calc(100vh - 56px);
+    position: fixed;
+    top: 56px;
+    left: 0;
+    overflow-y: auto;
+    /* Hide scrollbar - Firefox */
+    scrollbar-width: none;
+    /* Hide scrollbar - IE/Edge */
+    -ms-overflow-style: none;
+}
+
+/* Hide scrollbar - Chrome, Safari */
+#side-nav::-webkit-scrollbar {
+    width: 0px;
+    background: transparent;
+}
+
+/* Show scrollbar on hover */
+#side-nav:hover {
+    scrollbar-width: thin; /* Firefox */
+}
+
+#side-nav:hover::-webkit-scrollbar {
+    width: 8px;
+}
+
+#side-nav:hover::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+/* Styling for categories in the left, side nav section */
+#home {
+    background-color: #f2f2f2;
+}
+
+#home:hover {
+    background-color: #e5e5e5;
+}
+
+.category {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 12px;
+    border-bottom: 1px solid;
+    border-color: #e5e5e5;
+}
+
+.category h3 {
+    font-size: 16px;
+    font-weight: 500;
+    padding: 6px 12px 6px;
+}
+
+#heading {
+    padding-left: 0;
+    padding-right: 7px;
+}
+
+.category-items {
+    display: flex;
+    align-items: center;
+    border-radius: 7px;
+    height: 40px;
+    width: 204px;
+    padding: 0 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.category-items i {
+   font-size: 20px;
+   width: 16px;
+   height: 16px;
+   font-weight: 200;
+}
+
+.category-items img {
+    margin-right: 24px;
+}
+
+.category-items:hover {
+    background-color: #f2f2f2;
+}
+
+/* Left, side nav footer items */
+.side-nav-footer {
+    padding: 16px 24px;
+}
+
+.side-nav-footer span {
+    font-size: 13px;
+    font-weight: 500;
+    margin-right: 5px;
+    color: #606060;
+    cursor: pointer;
+}
+
+.footer-section-1 {
+    padding-bottom: 12px;
+}
+
+.footer-section-2 {
+    padding-bottom: 16px;
+}
+
+#copyright {
+    color: #909090;
+    font-size: 12px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+
+/* VIDEO CONTENT SECTION */
+#video-section {
+    width: calc(100vw - 240px);
+    margin-left: 250px;
+}
+
+/* Top button menu */
+.button-menu {
+    display: flex;
+    height: 56px;
+    gap: 12px;
+    padding: 0 15px;
+    position: sticky;
+    top: 56px;
+    background-color: white;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.button-menu button,
+.button-menu label {
+    border: none;
+    border-radius: 7px;
+    height: 32px;
+    padding: 0 12px;
+    padding-top: 6px;
+    margin: 12px 0px 12px 0;
+    background: #f2f2f2;
+    font-size: 14px;
+    font-weight: 600;
+    color: #262626;
+    cursor: pointer;
+    flex: 0 0 auto;
+}
+
+#all {
+    background: black;
+    color: white;
+    font-weight: 500;
+}
+
+#scroll {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    margin-top: 7px;
+    border-radius: 50px;
+    background-color: white; 
+    position: relative;
+    right: 50px;
+    z-index: 1;
+}
+
+#scroll:hover {
+    width: 40px;
+    height: 40px;
+    background-color: #e5e5e5;
+}
+
+/* Video grid section */
+.video-grid {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    padding-left: 15px;
+    padding-top: 24px;
+    gap: 15px;
+}
+
+/* Videos in video grid */
+.video {
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Thumbnail static image */
+.video .thumbnail img {
+    width: 398px;
+    height: 224px;
+    border-radius: 12px;
+    display: block;
+}
+
+/* Thumbnail video and preview hover effect */
+.video .preview {
+    width: 398px;
+    height: 224px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border-radius: 12px;
+}
+
+.video:hover .preview{
+    opacity: 1;
+}
+
+/* Content, details and more options button below video */
+.video .details {
+    display: flex;
+    margin-top: 10px;
+    width: 398px;
+    line-height: 20px;
+}
+
+.video .profile {
+    margin-right: 12px;
+}
+
+.video .profile img {
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+}
+
+.video .video-details p {
+    font-size: 16px;
+    font-weight: 500;
+    width: 314px;
+    color: rgb(15, 15, 15);
+}
+
+.video .posted-by {
+    font-size: 14px;
+    font-weight: 400;
+    color: #606060;
+}
+
+#more {
+    height: 36px;
+    width: 36px;
+    border: none;
+    background: none;
+    border-radius: 50px;
+}
+
+#more img {
+    margin-top: 2px;
+}
+
+#more:hover {
+    background-color: #e5e5e5;
+}
+
+/* Video shorts */
+
+/* Shorts title section */
+.shorts-title-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 40px;
+    width: 1216px;
+    padding-left: 8px;
+}
+
+.shorts-title {
+    display: flex;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.shorts-title img {
+    margin-right: 10px;
+}
+
+/* Shorts */
+#shorts {
+    width: 232px;
+    margin-bottom: 45px;
+}
+
+#shorts-thumbnail {
+    width: 232px;
+    height: 348px;
+    position: relative;
+    overflow: hidden;
+
+    aspect-ratio: 9 / 16;
+}
+
+#shorts-thumbnail img {
+    width: 232px;
+    height: 348px;
+    object-fit: cover;
+}
+
+#shorts-preview {
+    width: 232px;
+    height: 348px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#shorts-details p {
+    width: 196px;
+    padding-bottom: 5px;
+}
+
+#shorts-details span {
+    font-size: 14px;
+    font-weight: 400;
+    color: #606060;
+}
+
+
+/* ------------------------------------------------DARK MODE - MANUAL FEATURE----------------------------------------------- */
+
+
+/* Dark mode label */
+.toggle-btn {
+  display: inline-block;
+  text-align: center;
+  font-size: 14px;
+  width: 204px;
+  padding: 10px 20px;
+  background: #1c1c1c;
+  color: white;
+  cursor: pointer;
+  border-radius: 7px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+/* WHOLE PAGE BACKGROUND IN DARK MODE */
+
+body:has(#dark-toggle:checked) {
+  background: #151515;
+}
+
+/* NAVIGATION SECTION IN DARK MODE */
+
+/* Nav bar - Dark mode */
+#dark-toggle:checked ~ nav {
+  background: #151515;
+  color: white;
+}
+
+/* Menu icon - Dark mode */
+#menu {
+  transition: 0.3s ease;
+}
+
+body:has(#dark-toggle:checked) #menu {
+  filter: invert(1);
+}
+
+/* Logo - Dark mode */
+body:has(#dark-toggle:checked) .logo img[src="resources/logo.svg"] {
+  content: url("resources/logo-dark.svg");
+}
+
+/* Search-bar - Dark mode */
+.search .search-bar {
+  transition: 0.3s ease;
+}
+
+body:has(#dark-toggle:checked) .search .search-bar {
+  filter: invert(1);
+}
+
+/* Voice search - mic icon - Dark mode */
+#mic {
+  transition: 0.3s ease;
+}
+
+body:has(#dark-toggle:checked) #mic {
+  filter: invert(1);
+}
+
+/* Notification buttons in dark mode */
+
+/* Create button - Dark mode */
+.action-area .create {
+  transition: 0.3s ease;
+}
+
+body:has(#dark-toggle:checked) .action-area .create {
+  filter: invert(1);
+}
+
+/* Notify button - Dark mode */
+.action-area .notify {
+  transition: 0.3s ease;
+}
+
+body:has(#dark-toggle:checked) .action-area .notify {
+  filter: invert(1);
+}
+
+
+/* MAIN SECTION IN DARK MODE */
+
+/* Main - Dark mode */
+
+#dark-toggle:checked ~ main {
+  background: #151515;
+  color: white;
+}
+
+/* Side-nav section - Dark mode */
+
+/* Home - Dark mode */
+body:has(#dark-toggle:checked) #home {
+  background: #0f0f0f;
+}
+
+/* Category icon images - Dark mode */
+.category .dark-img {
+  transition: 0.3s ease;
+}
+
+body:has(#dark-toggle:checked) .category .dark-img {
+  filter: invert(1);
+}
+
+/* Playlist - Dark mode */
+.category-items a {
+  transition: 0.3s ease;
+}
+
+body:has(#dark-toggle:checked) .category-items a {
+  filter: invert(1);
+}
+
+/* Catergory-items hover effect - Dark mode */
+body:has(#dark-toggle:checked) .category-items:hover {
+  background: #333;
+}
+
+body:has(#dark-toggle:checked) #home:hover {
+  background: #1c1c1c;
+}
+
+body:has(#dark-toggle:checked) .category-items a:hover {
+  background: none;
+}
+
+
+/* Video content section - Dark mode */
+
+/* Top button menu section - Dark mode */
+#dark-toggle:checked ~ main .button-menu {
+  background: #151515;
+  color: white;
+}
+
+.button-menu button {
+  transition: 0.3s ease;
+}
+
+body:has(#dark-toggle:checked) .button-menu button,
+body:has(#dark-toggle:checked) .button-menu label{
+  filter: invert(1);
+}
+
+#scroll {
+  transition: 0.3s ease;
+}
+
+body:has(#dark-toggle:checked) #scroll {
+  filter: invert(1);
+}
+
+/* Video grid section - Dark mode */
+
+/* Video thumbnail details in dark mode */
+#dark-toggle:checked ~ main .video-details p{
+  background: #151515;
+  color: white;
+}
+
+/* More button on dark mode */
+#more {
+  transition: 0.3s ease;
+}
+
+body:has(#dark-toggle:checked) #more {
+  filter: invert(1);
+}
+
+/* Playlist background - Dark mode */
+
+body:has(#dark-toggle:checked) .playlist-list {
+  background: #1c1c1c;
+}
+
+/* Playlist hover - Dark mode */
+body:has(#dark-toggle:checked) .playlist-item:hover {
+  background: #333;
+}
+
+/* Playlist items background color on click - Dark mode */
+body:has(#dark-toggle:checked) #pl-1:checked ~ .playlist-layout label[for="pl-1"] {
+  background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-2:checked ~ .playlist-layout label[for="pl-2"] {
+  background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-3:checked ~ .playlist-layout label[for="pl-3"] {
+    background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-4:checked ~ .playlist-layout label[for="pl-4"] {
+    background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-5:checked ~ .playlist-layout label[for="pl-5"] {
+    background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-6:checked ~ .playlist-layout label[for="pl-6"] {
+    background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-7:checked ~ .playlist-layout label[for="pl-7"] {
+    background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-8:checked ~ .playlist-layout label[for="pl-8"] {
+    background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-9:checked ~ .playlist-layout label[for="pl-9"] {
+    background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-10:checked ~ .playlist-layout label[for="pl-10"] {
+    background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-11:checked ~ .playlist-layout label[for="pl-11"] {
+    background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-12:checked ~ .playlist-layout label[for="pl-12"] {
+    background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-13:checked ~ .playlist-layout label[for="pl-13"] {
+    background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-14:checked ~ .playlist-layout label[for="pl-14"] {
+    background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-15:checked ~ .playlist-layout label[for="pl-15"] {
+    background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-16:checked ~ .playlist-layout label[for="pl-16"] {
+    background: #262626;
+}
+
+body:has(#dark-toggle:checked) #pl-17:checked ~ .playlist-layout label[for="pl-17"] {
+    background: #262626;
+}
+
+
+/* ------------------------------------------------PLAYLIST PAGE - AI FEATURE 1-----------------------------------------------*/
+
+
+#playlists-active {
+    background-color: #f2f2f2;
+}
+
+.playlist-header {
+    padding: 16px 24px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.playlist-header-main {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.playlist-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #e5e5e5;
+    font-size: 11px;
+    font-weight: 500;
+    color: #606060;
+    width: fit-content;
+}
+
+.playlist-title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.playlist-meta {
+    font-size: 13px;
+    color: #606060;
+}
+
+.playlist-description {
+    font-size: 13px;
+    color: #606060;
+    max-width: 560px;
+    padding-bottom: 8px;
+}
+
+#playlist {
+    padding: 8px 24px 24px;
+}
+
+.playlist-layout {
+    display: flex;
+    gap: 24px;
+}
+
+.playlist-player {
+    flex: 2 1 0;
+}
+
+.playlist-frame {
+    display: none;
+}
+
+.playlist-frame iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+}
+
+.playlist-player-meta {
+    padding-top: 12px;
+}
+
+.playlist-player-meta h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.playlist-player-meta p {
+    font-size: 13px;
+    color: #606060;
+}
+
+.playlist-list {
+    flex: 1 1 0;
+    max-height: calc(100vh - 160px);
+    overflow-y: auto;
+    border-radius: 12px;
+    background: #f9f9f9;
+    padding: 4px 0;
+}
+
+.playlist-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.playlist-item:hover {
+    background: #f2f2f2;
+}
+
+.playlist-item-index {
+    width: 20px;
+    font-size: 12px;
+    color: #606060;
+    display: flex;
+    justify-content: center;
+    margin-top: 18px;
+}
+
+.playlist-item-thumb img {
+    width: 120px;
+    height: 68px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.playlist-item-info {
+    flex: 1 1 0;
+}
+
+.playlist-item-title {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.playlist-item-meta {
+    font-size: 12px;
+    color: #606060;
+}
+
+.playlist-item-duration {
+    font-size: 12px;
+    color: #606060;
+    margin-left: 8px;
+    margin-top: 18px;
+}
+
+/* Active frame + item highlighting via radio state */
+#pl-1:checked ~ .playlist-layout .frame-1,
+#pl-2:checked ~ .playlist-layout .frame-2,
+#pl-3:checked ~ .playlist-layout .frame-3,
+#pl-4:checked ~ .playlist-layout .frame-4,
+#pl-5:checked ~ .playlist-layout .frame-5,
+#pl-6:checked ~ .playlist-layout .frame-6,
+#pl-7:checked ~ .playlist-layout .frame-7,
+#pl-8:checked ~ .playlist-layout .frame-8,
+#pl-9:checked ~ .playlist-layout .frame-9,
+#pl-10:checked ~ .playlist-layout .frame-10,
+#pl-11:checked ~ .playlist-layout .frame-11,
+#pl-12:checked ~ .playlist-layout .frame-12,
+#pl-13:checked ~ .playlist-layout .frame-13,
+#pl-14:checked ~ .playlist-layout .frame-14,
+#pl-15:checked ~ .playlist-layout .frame-15,
+#pl-16:checked ~ .playlist-layout .frame-16,
+#pl-17:checked ~ .playlist-layout .frame-17 {
+    display: block;
+}
+
+#pl-1:checked ~ .playlist-layout label[for="pl-1"],
+#pl-2:checked ~ .playlist-layout label[for="pl-2"],
+#pl-3:checked ~ .playlist-layout label[for="pl-3"],
+#pl-4:checked ~ .playlist-layout label[for="pl-4"],
+#pl-5:checked ~ .playlist-layout label[for="pl-5"],
+#pl-6:checked ~ .playlist-layout label[for="pl-6"],
+#pl-7:checked ~ .playlist-layout label[for="pl-7"],
+#pl-8:checked ~ .playlist-layout label[for="pl-8"],
+#pl-9:checked ~ .playlist-layout label[for="pl-9"],
+#pl-10:checked ~ .playlist-layout label[for="pl-10"],
+#pl-11:checked ~ .playlist-layout label[for="pl-11"],
+#pl-12:checked ~ .playlist-layout label[for="pl-12"],
+#pl-13:checked ~ .playlist-layout label[for="pl-13"],
+#pl-14:checked ~ .playlist-layout label[for="pl-14"],
+#pl-15:checked ~ .playlist-layout label[for="pl-15"],
+#pl-16:checked ~ .playlist-layout label[for="pl-16"],
+#pl-17:checked ~ .playlist-layout label[for="pl-17"] {
+    background: #e5e5e5;
+}
+
+.category a {
+    text-decoration: none;
+    color: #0f0f0f;
+    font-weight: 400;
+}
+
+.category-items a {
+    padding-left: 0;
+}
+
+
+/* ---------------------------------------CATEGORY FILTER SYSTEM - AI FEATURE 2----------------------------------*/
+
+
+/* Hide filter radios */
+#video-section .filter-toggle {
+  display: none;
+}
+
+/* Default: show all videos */
+#video-section .video-grid .video {
+  display: flex;
+}
+
+/* Active filter button highlighting */
+#filter-all:checked ~ .button-menu label[for="filter-all"],
+#filter-smooth-jazz:checked ~ .button-menu label[for="filter-smooth-jazz"],
+#filter-music:checked ~ .button-menu label[for="filter-music"],
+#filter-ai:checked ~ .button-menu label[for="filter-ai"],
+#filter-neuroscience:checked ~ .button-menu label[for="filter-neuroscience"],
+#filter-podcasts:checked ~ .button-menu label[for="filter-podcasts"],
+#filter-computer-programming:checked ~ .button-menu label[for="filter-computer-programming"],
+#filter-deep-house:checked ~ .button-menu label[for="filter-deep-house"],
+#filter-visual-arts:checked ~ .button-menu label[for="filter-visual-arts"],
+#filter-live:checked ~ .button-menu label[for="filter-live"],
+#filter-architecture:checked ~ .button-menu label[for="filter-architecture"],
+#filter-motivation:checked ~ .button-menu label[for="filter-motivation"] {
+  background: black;
+  color: white;
+  font-weight: 500;
+}
+
+/* All filter */
+#filter-all:checked ~ .video-grid .video {
+  display: flex;
+}
+
+/* --- Shorts title visibility tied to filter state --- */
+
+/* Show Shorts title section only when "All" is active (default view) */
+#filter-all:checked ~ .video-grid .shorts-title-section {
+  display: flex;
+}
+
+/* Hide Shorts title section when any specific category filter is active */
+#filter-smooth-jazz:checked ~ .video-grid .shorts-title-section,
+#filter-music:checked ~ .video-grid .shorts-title-section,
+#filter-ai:checked ~ .video-grid .shorts-title-section,
+#filter-neuroscience:checked ~ .video-grid .shorts-title-section,
+#filter-podcasts:checked ~ .video-grid .shorts-title-section,
+#filter-computer-programming:checked ~ .video-grid .shorts-title-section,
+#filter-deep-house:checked ~ .video-grid .shorts-title-section,
+#filter-visual-arts:checked ~ .video-grid .shorts-title-section,
+#filter-live:checked ~ .video-grid .shorts-title-section,
+#filter-architecture:checked ~ .video-grid .shorts-title-section,
+#filter-motivation:checked ~ .video-grid .shorts-title-section {
+  display: none;
+}
+
+/* Smooth Jazz */
+#filter-smooth-jazz:checked ~ .video-grid .video {
+  display: none;
+}
+
+#filter-smooth-jazz:checked ~ .video-grid .cat-smooth-jazz {
+  display: flex;
+}
+
+/* Music */
+#filter-music:checked ~ .video-grid .video {
+  display: none;
+}
+
+#filter-music:checked ~ .video-grid .cat-music {
+  display: flex;
+}
+
+/* AI */
+#filter-ai:checked ~ .video-grid .video {
+  display: none;
+}
+
+#filter-ai:checked ~ .video-grid .cat-ai {
+  display: flex;
+}
+
+/* Neuroscience */
+#filter-neuroscience:checked ~ .video-grid .video {
+  display: none;
+}
+
+#filter-neuroscience:checked ~ .video-grid .cat-neuroscience {
+  display: flex;
+}
+
+/* Podcasts */
+#filter-podcasts:checked ~ .video-grid .video {
+  display: none;
+}
+
+#filter-podcasts:checked ~ .video-grid .cat-podcasts {
+  display: flex;
+}
+
+/* Computer Programming */
+#filter-computer-programming:checked ~ .video-grid .video {
+  display: none;
+}
+
+#filter-computer-programming:checked ~ .video-grid .cat-programming {
+  display: flex;
+}
+
+/* Deep House */
+#filter-deep-house:checked ~ .video-grid .video {
+  display: none;
+}
+
+#filter-deep-house:checked ~ .video-grid .cat-deep-house {
+  display: flex;
+}
+
+/* Visual Arts */
+#filter-visual-arts:checked ~ .video-grid .video {
+  display: none;
+}
+
+#filter-visual-arts:checked ~ .video-grid .cat-visual-arts {
+  display: flex;
+}
+
+/* Live */
+#filter-live:checked ~ .video-grid .video {
+  display: none;
+}
+
+#filter-live:checked ~ .video-grid .cat-live {
+  display: flex;
+}
+
+/* Architecture */
+#filter-architecture:checked ~ .video-grid .video {
+  display: none;
+}
+
+#filter-architecture:checked ~ .video-grid .cat-architecture {
+  display: flex;
+}
+
+/* Motivation */
+#filter-motivation:checked ~ .video-grid .video {
+  display: none;
+}
+
+#filter-motivation:checked ~ .video-grid .cat-motivation {
+  display: flex;
+}
+
+.category a {
+    text-decoration: none;
+    color: #0f0f0f;
+}
+
+.category-items a {
+    padding-left: 0;
+}
+
+
+/* --------------------------------------END-------------------------------------------------- */
+
+
+
+

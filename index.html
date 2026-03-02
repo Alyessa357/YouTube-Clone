@@ -2,17 +2,799 @@
 <html lang="en">
 
 <head>
-    
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>YouTube Clone</title>
 
+    <link rel="shortcut icon" href="https://www.youtube.com/s/desktop/97ece783/img/favicon_144x144.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    
     <link rel="stylesheet" href="style.css">
-
+    <link rel="stylesheet" href="responsive.css">
+    
 </head>
 
+    <!-- Dark Mode - Manual Feature -->
+     <input type="checkbox" id="dark-toggle" hidden>     
+
 <body>
-    
+
+    <!-- TOP NAVIGATION SECTION -->
+    <nav>
+
+        <!-- Menu icon and Logo -->
+        <section class="logo">
+            <img src="resources/menu.svg" alt="" id="menu">
+            <img src="resources/logo.svg" alt="logo">
+            <span>ZA</span>
+        </section>
+
+        <!-- Search bar and voice search button -->
+        <section class="search">
+            <form class="search-bar">
+                <input type="search" placeholder="Search">
+                <button><img src="resources/search.svg" alt="search"></button>
+            </form>
+            <img src="resources/mic.svg" id="mic" alt="voice-search">
+        </section>
+
+        <!-- Navigation buttons -->
+        <section class="action-area">
+            <button class="create"><img src="resources/add.svg" alt="create">Create</button>
+            <button class="notify"><img src="resources/notify.svg" alt="notifications" id="notify"></button>
+            <button class="profile"><img src="resources/profile.png" alt="profile" id="profile"></button>
+        </section>
+
+    </nav>
+
+
+    <main>
+
+        <!-- LEFT, SIDE NAVIGATION SECTION -->
+        <section id="side-nav">
+
+            <!-- First category -->
+            <div class="category">
+                <div class="category-items" id="home">
+                    <img src="resources/home.svg" alt="home" class="dark-img">
+                    <strong>Home</strong> 
+                </div>
+                <div class="category-items">
+                    <img src="resources/shorts.svg" alt="shorts" class="dark-img">
+                    Shorts
+                </div>
+                <div class="category-items">
+                    <img src="resources/subscriptions.svg" alt="subscriptions" class="dark-img">
+                    Subscriptions
+                </div>
+
+                <!-- Dark Model - Manual feature - lable -->
+                <label for="dark-toggle" class="toggle-btn">
+                    Dark Mode 
+                </label>
+            </div>
+
+            <!-- Second category -->
+            <div class="category" id="responsive-view">
+                <div class="category-items">
+                    <h3 id="heading">You</h3>
+                    <i class="material-icons">keyboard_arrow_right</i>
+                </div> 
+
+                <div class="category-items">
+                    <img src="resources/history.svg" alt="history" class="dark-img">
+                    History
+                </div>
+                
+                <!-- AI fearure - Playlist link -->
+                <div class="category-items">
+                    <img src="resources/playlists.svg" alt="playlists" class="dark-img">
+                    <a href="playlist.html" class="category-items">
+                       Playlists
+                    </a>
+                </div>
+                
+                <div class="category-items">
+                    <img src="resources/watch.svg" alt="watch" class="dark-img">
+                    Watch later
+                </div>
+                <div class="category-items">
+                    <img src="resources/like.svg" alt="like" class="dark-img">
+                    Liked videos
+                </div>
+                <div class="category-items">
+                    <img src="resources/videos.svg" alt="videos" class="dark-img">
+                    Your videos
+                </div>
+                <div class="category-items">
+                    <img src="resources/downloads.svg" alt="downloads" class="dark-img">
+                    Downloads
+                </div>
+            </div>
+
+            <!-- Third category -->
+            <div class="category" id="responsive-view">
+                <h3>Explore</h3>
+
+                <div class="category-items">
+                    <img src="resources/music.svg" alt="music" class="dark-img">
+                    Music
+                </div>
+                <div class="category-items">
+                    <img src="resources/gaming.svg" alt="gaming" class="dark-img">
+                    Gaming
+                </div>
+                <div class="category-items">
+                    <img src="resources/news.svg" alt="news" class="dark-img">
+                    News
+                </div>
+                <div class="category-items">
+                    <img src="resources/show.svg" alt="show" class="dark-img">
+                    Show more
+                </div>
+            </div>
+
+            <!-- Forth category -->
+            <div class="category" id="responsive-view">
+                <h3>More from YouTube</h3>
+
+                <div class="category-items">
+                    <img src="resources/youpremium.svg" alt="youtube-premium">
+                    YouTube Premium
+                </div>
+                <div class="category-items">
+                    <img src="resources/youstudio.svg" alt="youtube-studio">
+                    YouTube Studio
+                </div>
+                <div class="category-items">
+                    <img src="resources/youmusic.svg" alt="youtube-music">
+                    YouTube Music
+                </div>
+                <div class="category-items">
+                    <img src="resources/youkids.svg" alt="youtube-kids">
+                    YouTube Kids
+                </div>
+            </div>
+
+            <!-- Fifth category -->
+            <div class="category" id="responsive-view">
+                <div class="category-items">
+                    <img src="resources/settings.svg" alt="settings" class="dark-img">
+                    Settings
+                </div>
+                <div class="category-items">
+                    <img src="resources/report.svg" alt="report" class="dark-img">
+                    Report history
+                </div>
+                <div class="category-items">
+                    <img src="resources/help.svg" alt="help" class="dark-img">
+                    Help
+                </div>
+                <div class="category-items">
+                    <img src="resources/feedback.svg" alt="feedback" class="dark-img">
+                    Send feedback
+                </div>
+            </div>
+
+            <!-- Side nav footer items -->
+            <div class="side-nav-footer">
+            
+                <div class="footer-section-1">
+                    <span>About</span>
+                    <span>Press</span>
+                    <span>Copyright</span>
+                    <span>Contact Us</span>
+                    <span>Creator</span>
+                    <span>Advertise</span>
+                    <span>Developers</span>
+                </div>
+
+                <div class="footer-section-2">
+                    <span>Terms</span>
+                    <span>Privacy</span>
+                    <span>Policy & Safety</span>
+                    <span>How YouTube works</span>
+                    <span>Test new features</span>
+                </div>  
+
+                <span id="copyright">© 2026 Zaio Youtube Clone</span>      
+              
+            </div>
+
+        </section>
+
+
+        <!-- VIDEO CONTENT SECTION -->
+        <section id="video-section">
+
+            <!-- Category filter System - AI Feature 2 - Hidden category filter radios -->
+            <input type="radio" name="category-filter" id="filter-all" class="filter-toggle" checked>
+            <input type="radio" name="category-filter" id="filter-smooth-jazz" class="filter-toggle">
+            <input type="radio" name="category-filter" id="filter-music" class="filter-toggle">
+            <input type="radio" name="category-filter" id="filter-ai" class="filter-toggle">
+            <input type="radio" name="category-filter" id="filter-neuroscience" class="filter-toggle">
+            <input type="radio" name="category-filter" id="filter-podcasts" class="filter-toggle">
+            <input type="radio" name="category-filter" id="filter-computer-programming" class="filter-toggle">
+            <input type="radio" name="category-filter" id="filter-deep-house" class="filter-toggle">
+            <input type="radio" name="category-filter" id="filter-visual-arts" class="filter-toggle">
+            <input type="radio" name="category-filter" id="filter-live" class="filter-toggle">
+            <input type="radio" name="category-filter" id="filter-architecture" class="filter-toggle">
+            <input type="radio" name="category-filter" id="filter-motivation" class="filter-toggle">
+
+
+
+            <!-- Top Button menu -->
+            <div class="button-menu">
+                <label for="filter-all" id="all">All</label>
+                <label for="filter-smooth-jazz">Smooth Jazz</label>
+                <label for="filter-music">Music</label>
+                <label for="filter-ai">AI</label>
+                <label for="filter-neuroscience">Neuroscience</label>
+                <label for="filter-podcasts">Podcasts</label>
+                <label for="filter-computer-programming">Computer Programming</label>
+                <label for="filter-deep-house">Deep House</label>
+                <label for="filter-visual-arts">Visual Arts</label>
+                <label for="filter-live">Live</label>
+                <label for="filter-architecture">Architecture</label>
+                <label for="filter-motivation">Motivation</label>
+                <label for="filter-music">Mix</label>
+                <img src="resources/arrow.svg" alt="next" id="scroll">
+            </div>
+
+            <!-- Video grid section -->
+            <div class="video-grid">
+
+                <!-- Videos (1st set)-->
+                <div class="video cat-motivation cat-podcasts">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail">
+                        <img src="https://i.ytimg.com/vi/fXyRprdoEoE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBYZQ2cSlIg3MN32-Q9PPVU5Atb7g" alt="thumbnail-img">
+                        <iframe class="preview" src="https://www.youtube.com/embed/fXyRprdoEoE?si=BYCzsO7MhDyFZoEZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                        <!-- Profile picture -->
+                        <div class="profile">
+                            <img src="https://yt3.ggpht.com/tw9EX9JBePgRa2kUI9UfydwlOQm5MFbifKHnrECsZYBlb-TTsc3ijHrwna1GP9odyjvqHPanGQ=s68-c-k-c0x00ffffff-no-rj" alt="profile-picture">
+                        </div>
+                        
+                        <!-- Details about video -->
+                        <div class="video-details">
+                            <p>How to Build Systems to Actually Achieve Your Goals</p>
+                            <div class="posted-by">
+                                <span>Justin Sung</span>
+                                <div class="view-date">
+                                  <span>2.2M Views</span>
+                                  <span>·</span>
+                                  <span>7 month ago</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+                    </div>
+                    
+                </div>
+
+                <div class="video cat-smooth-jazz cat-music cat-live">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail">
+                        <img src="https://i.ytimg.com/vi/JMOwf45cM4Q/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAj-BQmLVNOF0L4Wbv4XVQH5mdnnA" alt="thumbnail-img">
+                        <iframe class="preview" src="https://www.youtube.com/embed/JMOwf45cM4Q?si=LFlr4AzvGYefrtdE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                        <!-- Profile picture -->
+                        <div class="profile">
+                            <img src="https://yt3.ggpht.com/ZVRr_E4qHt5KtQDOB0XiGItvdK0WUtVdTKrwEDkvmDbn9Ho186nBopcH6S2FrNjf_dvTOj9sgA=s68-c-k-c0x00ffffff-no-rj" alt="profile-picture">
+                        </div>
+                        
+                        <!-- Details about video -->
+                        <div class="video-details">
+                            <p>[24/7 LIVE] Deep Focus LoFi ☕️ Calm Beats for Work, Study & Productivity</p>
+                            <div class="posted-by">
+                                <span>Peaceful Flow & Focus Lofi</span>
+                                <div class="view-date">
+                                  <span>4.5K Views</span>
+                                  <span>·</span>
+                                  <span>1 month ago</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+                    </div>
+
+                </div>
+
+                <div class="video cat-motivation cat-neuroscience">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail">
+                        <img src="https://i.ytimg.com/vi/OQdkjUM3yks/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDTlpWnFe_gQYdLz8iDEgKzGNC83w" alt="thumbnail-img">
+                        <iframe class="preview" src="https://www.youtube.com/embed/OQdkjUM3yks?si=CtaRXDiWUa9iNAu1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                        <!-- Profile picture -->
+                        <div class="profile">
+                            <img src="https://yt3.ggpht.com/PzxRKz4OoM-S38KJv7q-wsjmtqJzSeh2Xz9lvUfbRr-GjDy7sje7gDa9TgcXV8QVDvzmWxv61DM=s68-c-k-c0x00ffffff-no-rj" alt="profile-picture">
+                        </div>
+                        
+                        <!-- Details about video -->
+                        <div class="video-details">
+                            <p>How To Learn Any Skill So Fast It Feels Illegal</p>
+                            <div class="posted-by">
+                                <span>Jim Kwik</span>
+                                <div class="view-date">
+                                  <span>673K Views</span>
+                                  <span>·</span>
+                                  <span>8 month ago</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+                    </div>
+                    
+                </div>
+
+                <div class="video cat-architecture">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail">
+                        <img src="https://i.ytimg.com/vi/CF97mtu3qlE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLA2IQpXJOl4EHOl8gefR0xL3uSuAA" alt="thumbnail-img">
+                        <iframe class="preview" src="https://www.youtube.com/embed/CF97mtu3qlE?si=54wjF_fH-Qn8OMKp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                        <!-- Profile picture -->
+                        <div class="profile">
+                            <img src="https://yt3.ggpht.com/eT4jNc3KJebg3bFbKPMlG-4XhOKIs5_3lv13S8kShhkD6S2SPTbITVOsqJAEekL_ep4w8JFtyg=s68-c-k-c0x00ffffff-no-rj" alt="profile-picture">
+                        </div>
+                            
+                        <!-- Details about video -->
+                        <div class="video-details">
+                            <p>How This Famous Architect Revolutionized The Way Architects Design | Architectural Digest</p>
+                            <div class="posted-by">
+                                <span>Architectural Digest</span>
+                                <div class="view-date">
+                                  <span>804K Views</span>
+                                  <span>·</span>
+                                  <span>10 month ago</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+                    </div>
+                    
+                </div>
+
+                <div class="video cat-neuroscience cat-motivation">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail">
+                        <img src="https://i.ytimg.com/vi/pe3ndaTKjuM/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC5l3KDgPJWvIwPJSXQgJ6qeSav1w" alt="thumbnail-img">
+                        <iframe class="preview" src="https://www.youtube.com/embed/pe3ndaTKjuM?si=X__W1b-jXhoTtr0P" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                        <!-- Profile picture -->
+                        <div class="profile">
+                            <img src="https://yt3.ggpht.com/t48740gfrxCwt_Qf2UR-WqV0XSs483J8xHzs4knEb016QI6x6GWChjWSkKfgSxXhj9hGjCPh_g=s68-c-k-c0x00ffffff-no-rj" alt="profile-picture">
+                        </div>
+                            
+                        <!-- Details about video -->
+                        <div class="video-details">
+                            <p>The 3 Brain Strategies That *Actually* Rewire Your Mind (Neuroscience Explained)</p>
+                            <div class="posted-by">
+                                <span>Dr. Tracey Marks</span>
+                                <div class="view-date">
+                                  <span>1.6M Views</span>
+                                  <span>·</span>
+                                  <span>1 year ago</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+                    </div>
+                    
+                </div>
+
+                <div class="video cat-smooth-jazz cat-music">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail">
+                        <img src="https://i.ytimg.com/vi/U3n31M81RpE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBhwPwossUm-DPA20jM4mA0dI-xEg" alt="thumbnail-img">
+                        <iframe class="preview" src="https://www.youtube.com/embed/U3n31M81RpE?si=D7iOfIG1ko6_y-Ca" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                        <!-- Profile picture -->
+                        <div class="profile">
+                            <img src="https://yt3.ggpht.com/_ItCR27mSLW6zo0K3nS1S_Eh3qepBkCiPExEYWdJpwGvS9yARNSPXc6HsNctq_AhglGw839u=s88-c-k-c0x00ffffff-no-rj" alt="profile-picture">
+                        </div>
+                            
+                        <!-- Details about video -->
+                        <div class="video-details">
+                            <p>Smooth Jazz Saxophone Music - Cool Cafe Vibes • Relaxing Saxophone Instrumental for Dinner & Chill</p>
+                            <div class="posted-by">
+                                <span>Dr.SaxLove</span>
+                                <div class="view-date">
+                                  <span>2.2 Views</span>
+                                  <span>·</span>
+                                  <span>7 month ago</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+                    </div>
+                    
+                </div>
+
+
+                <!-- Video shorts -->
+
+                <!-- Shorts title section -->
+                 <div class="shorts-title-section">
+                    <!-- Title -->
+                    <span class="shorts-title">
+                       <img src="resources/yt-icon.svg" alt="yt-icon">
+                       Shorts
+                    </span>
+
+                    <!-- More options button -->
+                    <button id="more"><img src="resources/more.svg" alt="more"></button>
+                 </div>
+
+                <!-- Shorts -->
+                <div class="video cat-smooth-jazz cat-music shorts-hide-mobile" id="shorts">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail" id="shorts-thumbnail">
+                        <img src="https://i.ytimg.com/vi/k0XDGsv9nPE/oar3.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLDkGaUne_cFfwUxMRoizFjAWauFPQ&usqp=CCk" alt="thumbnail-img">
+                        <!-- <iframe src="https://www.youtube.com/embed/k0XDGsv9nPE" title="Jazz &amp; Soul R&amp;B 24/7  Work, Study &amp; Late-Night Relaxation 🎷✨ #soulrnb #mellowmoodstation #music" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
+                        <iframe class="preview" id="shorts-preview" src="https://www.youtube.com/embed/k0XDGsv9nPE" title="Jazz &amp; Soul R&amp;B 24/7  Work, Study &amp; Late-Night Relaxation 🎷✨ #soulrnb #mellowmoodstation #music" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                        
+                        <!-- Details about video -->
+                        <div class="video-details" id="shorts-details">
+                            <p>Smooth Jazz Saxophone Music - Cool Cafe Vibes...</p>
+                            <span>195K Views</span>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+
+                    </div>
+                    
+                </div>
+
+                <div class="video cat-neuroscience cat-motivation shorts-hide-mobile" id="shorts">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail" id="shorts-thumbnail">
+                        <img src="https://i.ytimg.com/vi/-2LmAkel0ZQ/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCLq-nnP726OEBFiz_bvUK8b8NFDA&usqp=CCk" alt="thumbnail-img">
+                        <iframe class="preview" id="shorts-preview" src="https://www.youtube.com/embed/-2LmAkel0ZQ" title="2 Brain Exercises to Sharpen Your Memory! 🧠" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                            
+                        <!-- Details about video -->
+                        <div class="video-details" id="shorts-details">
+                            <p>2 Brain Exercises to Sharpen Your Memory!</p>
+                            <span>58K Views</span>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+
+                    </div>
+                    
+                </div>
+
+                <div class="video cat-visual-arts shorts-hide-mobile" id="shorts">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail" id="shorts-thumbnail">
+                        <img src="https://i.ytimg.com/vi/guWuLB1eI8s/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBD96vlIWSKdmgJbsVfHIEjYOl-vg&usqp=CCk" alt="thumbnail-img">
+                        <iframe class="preview" id="shorts-preview" src="https://www.youtube.com/embed/guWuLB1eI8s" title="Van Gogh comes to life" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                            
+                        <!-- Details about video -->
+                        <div class="video-details" id="shorts-details">
+                            <p>Van Gogh comes to life</p>
+                            <span>442K Views</span>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+
+                    </div>
+                    
+                </div>
+
+                <div class="video cat-visual-arts cat-motivation shorts-hide-tablet" id="shorts">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail" id="shorts-thumbnail">
+                        <img src="https://i.ytimg.com/vi/yjal28KdWXM/oardefault.jpg?sqp=-oaymwEoCJwEENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBe4SfJNFvrhSTnioLuCnWa3tbqPQ&usqp=CCk" alt="thumbnail-img">
+                        <iframe class="preview" id="shorts-preview" src="https://www.youtube.com/embed/yjal28KdWXM" title="The Power of Creative Art ☠️🔥" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                            
+                        <!-- Details about video -->
+                        <div class="video-details" id="shorts-details">
+                            <p>The Power of Creative Art </p>
+                            <span>21M Views</span>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+
+                    </div>
+                    
+                </div>
+
+                <div class="video video cat-deep-house cat-music shorts-hide-tablet" id="shorts">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail" id="shorts-thumbnail">
+                        <img src="https://i.ytimg.com/vi/AmZThGLDR_c/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLAJXnR95KzH95XxSfTxIR_RaVWYCw&usqp=CCk" alt="thumbnail-img">
+                        <iframe class="preview" id="shorts-preview" src="https://www.youtube.com/embed/AmZThGLDR_c" title="Melodic deep house mix 2023" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                            
+                        <!-- Details about video -->
+                        <div class="video-details" id="shorts-details">
+                            <p>Melodic deep house mix 2023</p>
+                            <span>1.1M Views</span>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+
+                    </div>
+                    
+                </div>
+
+                
+                <!-- Videos (2nd set) -->
+                <div class="video cat-visual-arts cat-motivation">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail">
+                        <img src="https://i.ytimg.com/vi/vVPRbZ4Y378/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAMYceNOvGuqVrq1d2aDeyKIP8geg" alt="thumbnail-img">
+                        <iframe class="preview" src="https://www.youtube.com/embed/vVPRbZ4Y378" title="how to create your best art (nobody teaches this)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                        <!-- Profile picture -->
+                        <div class="profile">
+                            <img src="https://yt3.ggpht.com/ba9ibRZwCMQmNoEpdqbNxSvZtaUH8-y-ZWIEfSUpIl12GTOwyv-jUpjJpmO28oaxOjNWqEH1IA=s88-c-k-c0x00ffffff-no-rj" alt="profile-picture">
+                        </div>
+                            
+                        <!-- Details about video -->
+                        <div class="video-details">
+                            <p>how to create your best art (nobody teaches this)</p>
+                            <div class="posted-by">
+                                <span>World of Creatives</span>
+                                <div class="view-date">
+                                  <span>679K Views</span>
+                                  <span>·</span>
+                                  <span>10 months ago</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+                    </div>
+                    
+                </div>
+
+                <div class="video cat-deep-house cat-music">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail">
+                        <img src="https://i.ytimg.com/vi/WORD_7mVv44/hqdefault.jpg?sqp=-oaymwEnCOADEI4CSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCB6FjML4pRfN7V6LatNkMzSOmrUw" alt="thumbnail-img">
+                        <iframe class="preview" src="https://www.youtube.com/embed/WORD_7mVv44?si=SwHoaPSqA7h7b4HL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                        <!-- Profile picture -->
+                        <div class="profile">
+                            <img src="https://yt3.ggpht.com/QTkoXkZteDKNRXXajtc-bYg4vg18R43FkyUvCsYtJHgN6UfCiWj4hi7pNJpTWaMVwFa4mqfmng=s88-c-k-c0x00ffffff-no-rj" alt="profile-picture">
+                        </div>
+                            
+                        <!-- Details about video -->
+                        <div class="video-details">
+                            <p>Soulful Afro Deep House 2025 Stress Relief Chillout Mix</p>
+                            <div class="posted-by">
+                                <span>Timeless Inspired</span>
+                                <div class="view-date">
+                                  <span>185K Views</span>
+                                  <span>·</span>
+                                  <span>2 months ago</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+                    </div>
+                    
+                </div>
+
+                <div class="video cat-architecture">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail">
+                        <img src="https://i.ytimg.com/vi/OgribLSWhNE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBeb_0F7r9KR5OYRecW8PLVR-Bt5Q" alt="thumbnail-img">
+                        <iframe class="preview" src="https://www.youtube.com/embed/OgribLSWhNE?si=4EUhsLHbIhnAbH4O" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                        <div class="profile">
+                            <img src="https://yt3.ggpht.com/eT4jNc3KJebg3bFbKPMlG-4XhOKIs5_3lv13S8kShhkD6S2SPTbITVOsqJAEekL_ep4w8JFtyg=s88-c-k-c0x00ffffff-no-rj" alt="profile-picture">
+                        </div>
+                            
+                        <!-- Details about video -->
+                        <div class="video-details">
+                            <p>Inside a Woodland Home Built Over Water to Become One With Nature | Architectural Digest</p>
+                            <div class="posted-by">
+                                <span>Architectural Digest</span>
+                                <div class="view-date">
+                                  <span>2.1M Views</span>
+                                  <span>·</span>
+                                  <span>8 months ago</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+                    </div>
+                    
+                </div>
+
+                <div class="video video cat-programming">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail">
+                        <img src="https://i.ytimg.com/vi/d86ws7mQYIg/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCZtzkmajPQbD6jYIANhFVCmXzcGg" alt="thumbnail-img">
+                        <iframe class="preview" src="https://www.youtube.com/embed/d86ws7mQYIg?si=j8-czgFB6fYPpU1w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                        <!-- Profile picture -->
+                        <div class="profile">
+                            <img src="https://yt3.ggpht.com/3NA84SrZjBn4mqokZwGCNLeqAldLRdGZihlfXcTg_thd20VxdXvE69aswDmEOydcEitGC2DEQlY=s68-c-k-c0x00ffffff-no-rj" alt="profile-picture">
+                        </div>
+                            
+                        <!-- Details about video -->
+                        <div class="video-details">
+                            <p>How does Computer Hardware Work? 💻🛠🔬 [3D Animated Teardown]</p>
+                            <div class="posted-by">
+                                <span>Branch Education</span>
+                                <div class="view-date">
+                                  <span>3.6M Views</span>
+                                  <span>·</span>
+                                  <span>2 year ago</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- More options video -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+                    </div>
+                    
+                </div>
+
+                <div class="video cat-visual-arts">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail">
+                        <img src="https://i.ytimg.com/vi/q8Y0mgSmyGg/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCy2OqwKMZzzq9yLlYdv1eOL3EaHA" alt="thumbnail-img">
+                        <iframe class="preview" src="https://www.youtube.com/embed/q8Y0mgSmyGg?si=Ov462mhFZwarAQSF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                        <!-- Profile picture -->
+                        <div class="profile">
+                            <img src="https://yt3.ggpht.com/YROrVMk_39pfLxsLYdLfG1yjnMB5HrHDi201hACTKufYcZd7QVCgqGLqruyaMCpLo--MU6_DNA=s68-c-k-c0x00ffffff-no-rj" alt="profile-picture">
+                        </div>
+                            
+                        <!-- Details about video -->
+                        <div class="video-details">
+                            <p>Luxury Texture Art: How I created this Masterpiece on a Budget!</p>
+                            <div class="posted-by">
+                                <span>Mohamed Mahmoud Art</span>
+                                <div class="view-date">
+                                  <span>191K Views</span>
+                                  <span>·</span>
+                                  <span>7 days ago</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+                    </div>
+                    
+                </div>
+
+                <div class="video cat-programming cat-ai cat-motivation">
+
+                    <!-- Thumbnail static image + hover video preview -->
+                    <div class="thumbnail">
+                        <img src="https://i.ytimg.com/vi/w4rG5GY9IlA/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD07LxmC_A5mzDbOpqIDffJ2Kgx_A" alt="thumbnail-img">
+                        <iframe class="preview" src="https://www.youtube.com/embed/w4rG5GY9IlA?si=oB-imARA1iyDeVeW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <!-- Content below video thumbnail -->
+                    <div class="details">
+                        <!-- Profile picture -->
+                        <div class="profile">
+                            <img src="https://yt3.ggpht.com/1gDPO-4YPWFErfn3yQBnv0yxpkmiud1m5CrorApkOqUYdNd9FrZQ9xB9C9VmDt4EsgArnlwqAQc=s68-c-k-c0x00ffffff-no-rj" alt="profile-picture">
+                        </div>
+                            
+                        <!-- Details about video -->
+                        <div class="video-details">
+                            <p>Learning Software Engineering During the Era of AI | Raymond Fu | TEDxCSTU</p>
+                            <div class="posted-by">
+                                <span>TEDx Talks</span>
+                                <div class="view-date">
+                                  <span>631K Views</span>
+                                  <span>·</span>
+                                  <span>7 months ago</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- More options button -->
+                        <button id="more"><img src="resources/more.svg" alt="more"></button>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </section>
+    </main>
 </body>
 
 </html>
